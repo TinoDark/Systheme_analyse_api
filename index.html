@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyse des Données</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .result { margin: 20px 0; padding: 10px; border: 1px solid #ccc; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Analyse des Données d'Étudiants</h1>
+    <form id="analyseForm">
+        <label for="endpoint">Endpoint:</label>
+        <select id="endpoint">
+            <option value="analyse-ue">Analyse UE</option>
+            <option value="analyse-semestre">Analyse Semestre</option>
+            <option value="analyse-annee">Analyse Année</option>
+            <option value="analyse-cohorte">Analyse Cohorte</option>
+        </select>
+        <br><br>
+        <label for="ue">UE:</label>
+        <select id="ue">
+            <option value="">-- Sélectionner UE --</option>
+        </select>
+        <br><br>
+        <label for="semestre">Semestre:</label>
+        <select id="semestre">
+            <option value="">-- Sélectionner Semestre --</option>
+        </select>
+        <br><br>
+        <label for="annee">Année:</label>
+        <select id="annee">
+            <option value="">-- Sélectionner Année --</option>
+        </select>
+        <br><br>
+        <label for="cohorte">Cohorte:</label>
+        <select id="cohorte">
+            <option value="">-- Sélectionner Cohorte --</option>
+        </select>
+        <br><br>
+        <button type="submit">Analyser</button>
+    </form>
+    <div id="results"></div>
+    <script src="script.js"></script>
+</body>
+</html>
